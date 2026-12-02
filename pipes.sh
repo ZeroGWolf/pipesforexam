@@ -378,6 +378,7 @@ main() {
     done
 
     cleanup
+    print 'Hi from gavin'
 }
 
 
